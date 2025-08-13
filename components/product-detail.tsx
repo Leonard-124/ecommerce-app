@@ -50,7 +50,7 @@ export const ProductDetail = ({ product }: Props) => {
         )}
         <div className="flex items-center space-x-4">
           <Button variant="outline" onClick={() => removeItem(product.id)}>
-            –
+            -
           </Button>
           <span className="text-lg font-semibold">{quantity}</span>
           <Button onClick={onAddItem}>+</Button>
